@@ -1,5 +1,5 @@
 # python-alpaca-trading-bot
-# python-alpaca-trading-bot
+
 
 Automated stock trading bot in Python using the Alpaca **paper-trading** API. It uses a moving average crossover strategy with bracket orders (take-profit / stop-loss) on a continuous polling loop. Built with Claude as an AI coding assistant.
 
